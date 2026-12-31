@@ -1,0 +1,16 @@
+# Môi trường Python
+.venv/
+venv/
+
+# File Python sinh ra
+__pycache__/
+*.pyc
+
+# File môi trường và thông tin bí mật
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.env
+.vscode/
